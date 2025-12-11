@@ -1188,3 +1188,370 @@ h6 {
 .discovery-cta-feature svg {
   color: var(--color-accent);
 }
+
+/* ========================================
+   MOBILE RESPONSIVE OPTIMIZATIONS
+   ======================================== */
+
+/* Extra small devices (phones, 480px and down) */
+@media (max-width: 480px) {
+  :root {
+    --container-padding: var(--space-4);
+  }
+
+  /* Header Mobile */
+  .header {
+    padding: var(--space-3) 0;
+  }
+
+  .logo {
+    font-size: var(--text-lg);
+  }
+
+  /* Hero Mobile */
+  .hero {
+    min-height: auto;
+    padding: var(--space-24) 0 var(--space-12);
+  }
+
+  .hero-inner {
+    gap: var(--space-8);
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 8vw, 3rem);
+    line-height: 1.1;
+  }
+
+  .hero-subtitle {
+    font-size: var(--text-base);
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Video Frame Mobile - Simplified */
+  .video-frame {
+    margin-top: var(--space-6);
+  }
+
+  .video-frame-device {
+    padding: var(--space-2) var(--space-2) 0;
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+  }
+
+  .video-frame-device::before {
+    width: 8px;
+    height: 8px;
+    top: 8px;
+  }
+
+  .video-frame-screen {
+    border-radius: var(--radius-sm);
+    border-width: 2px;
+  }
+
+  .video-frame-base {
+    height: 12px;
+    margin: 0 -10px;
+  }
+
+  .video-frame-stand {
+    width: 100px;
+    height: 30px;
+  }
+
+  .video-frame-stand::before {
+    width: 140px;
+    height: 5px;
+  }
+
+  /* About Mobile */
+  .about {
+    padding: var(--space-16) 0;
+  }
+
+  .about-content {
+    max-width: 100%;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .stat {
+    padding: var(--space-4);
+  }
+
+  .stat-value {
+    font-size: var(--text-2xl);
+  }
+
+  /* Value Prop Mobile */
+  .value-prop {
+    padding: var(--space-16) 0;
+  }
+
+  .value-prop-title {
+    font-size: var(--text-2xl);
+    margin-bottom: var(--space-8);
+  }
+
+  .value-list {
+    max-width: 100%;
+  }
+
+  .value-text {
+    font-size: var(--text-base);
+  }
+
+  /* Consulting/Pricing Mobile */
+  .consulting {
+    padding: var(--space-16) 0;
+  }
+
+  .section-header {
+    margin-bottom: var(--space-10);
+  }
+
+  .section-title {
+    font-size: var(--text-2xl);
+  }
+
+  .pricing-card {
+    padding: var(--space-6);
+  }
+
+  .pricing-card.featured::before {
+    font-size: 10px;
+    padding: var(--space-1) var(--space-2);
+    top: var(--space-3);
+    right: var(--space-3);
+  }
+
+  .pricing-name {
+    font-size: var(--text-xl);
+  }
+
+  .pricing-amount {
+    font-size: var(--text-3xl);
+  }
+
+  /* Discovery CTA Mobile */
+  .discovery-cta {
+    padding: var(--space-16) 0;
+  }
+
+  .discovery-cta-inner {
+    padding: var(--space-6);
+  }
+
+  .discovery-cta-title {
+    font-size: var(--text-xl);
+  }
+
+  .discovery-cta-features {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  /* Testimonials Mobile */
+  .testimonials {
+    padding: var(--space-16) 0;
+  }
+
+  .testimonial-card {
+    padding: var(--space-6);
+  }
+
+  .testimonial-quote {
+    font-size: var(--text-base);
+    padding-left: var(--space-4);
+  }
+
+  .testimonial-quote::before {
+    font-size: var(--text-3xl);
+  }
+
+  /* FAQ Mobile */
+  .faq {
+    padding: var(--space-16) 0;
+  }
+
+  .faq-question {
+    font-size: var(--text-base);
+    padding: var(--space-4) 0;
+  }
+
+  /* Contact Mobile */
+  .contact {
+    padding: var(--space-16) 0;
+  }
+
+  .form-input,
+  .form-textarea {
+    padding: var(--space-3);
+    font-size: 16px;
+    /* Prevents iOS zoom on focus */
+  }
+
+  .form-checkbox-label {
+    font-size: var(--text-xs);
+  }
+
+  /* Footer Mobile */
+  .footer {
+    padding: var(--space-10) 0;
+  }
+
+  .footer-inner {
+    gap: var(--space-6);
+  }
+
+  .social-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+  }
+
+  .social-link {
+    width: 40px;
+    height: 40px;
+  }
+
+  .social-link svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Buttons Mobile */
+  .btn {
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--text-xs);
+  }
+
+  .btn-lg {
+    padding: var(--space-4) var(--space-8);
+    font-size: var(--text-sm);
+  }
+}
+
+/* Small devices (landscape phones, 481px - 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .hero {
+    padding: var(--space-28) 0 var(--space-16);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discovery-cta-features {
+    flex-direction: row;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+
+  /* Larger touch targets */
+  .btn {
+    min-height: 48px;
+  }
+
+  .nav-link {
+    padding: var(--space-2) 0;
+  }
+
+  .faq-question {
+    min-height: 56px;
+  }
+
+  .social-link {
+    min-width: 48px;
+    min-height: 48px;
+  }
+
+  /* Remove hover effects on touch */
+  .pricing-card:hover {
+    transform: none;
+  }
+
+  .value-item:hover {
+    transform: none;
+  }
+
+  .btn-primary:hover {
+    transform: none;
+  }
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: rgba(255, 255, 255, 0.3);
+    --color-text-secondary: #c0c0c0;
+    --color-text-muted: #999999;
+  }
+
+  .btn-secondary {
+    border-width: 2px;
+  }
+}
+
+/* Print styles */
+@media print {
+
+  .header,
+  .nav-mobile,
+  .video-frame,
+  .btn,
+  .social-links {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 2rem 0;
+  }
+}
